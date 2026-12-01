@@ -1,0 +1,4 @@
+name,start_value,monthly_contribution,annual_return_pct,annual_vol_pct,years,target,floor
+Base case,100000,2000,7,15,10,500000,50000
+Lower return,100000,2000,5,15,10,500000,50000
+Higher volatility,100000,2000,7,25,10,500000,50000
