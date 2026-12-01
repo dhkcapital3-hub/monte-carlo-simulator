@@ -38,6 +38,12 @@ work out?
 ## Install
 
 ```bash
+pip install monte-carlo-simulator
+```
+
+Or from source:
+
+```bash
 git clone https://github.com/dhkcapital3-hub/monte-carlo-simulator.git
 cd monte-carlo-simulator
 pip install -e ".[dev]"
