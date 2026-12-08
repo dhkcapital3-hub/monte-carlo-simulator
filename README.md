@@ -38,7 +38,7 @@ work out?
 ## Install
 
 ```bash
-pip install monte-carlo-simulator
+pip install git+https://github.com/dhkcapital3-hub/monte-carlo-simulator.git
 ```
 
 Or from source:
