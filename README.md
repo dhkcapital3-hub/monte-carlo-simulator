@@ -4,7 +4,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](pyproject.toml)
 
-Small, auditable Monte Carlo simulation for startups and fractional CFOs.
+Small, auditable Monte Carlo simulation for small businesses.
 
 No API keys. No network calls. No black box. Every run is seeded, so
 the same inputs always give the same answer, and every draft summary
