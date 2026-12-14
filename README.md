@@ -4,7 +4,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](pyproject.toml)
 
-Small, auditable Monte Carlo simulation for small businesses.
+Small, auditable Monte Carlo simulation for finance teams and investors.
 
 No API keys. No network calls. No black box. Every run is seeded, so
 the same inputs always give the same answer, and every draft summary
@@ -15,7 +15,7 @@ Built by Diana Kwon.
 
 ## Who it's for
 
-The founder or fractional CFO who is tired of a forecast that gives
+The CFO, FP&A lead or investor who is tired of a forecast that gives
 one number and wants the honest answer instead: how often does this
 work out?
 
